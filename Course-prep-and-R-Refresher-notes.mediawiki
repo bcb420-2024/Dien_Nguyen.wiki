@@ -1,3 +1,6 @@
+Unit 1:
+Go to edit view and preview to see effects of markup.
+
 '''emphasize''' this text
 A single newline has no effect.
 Like this
