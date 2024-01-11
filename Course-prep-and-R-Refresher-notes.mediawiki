@@ -1,4 +1,5 @@
-Unit 1:
+<h2>Unit 1</h2>
+
 Go to edit view and preview to see effects of markup.
 
 '''emphasize''' this text
