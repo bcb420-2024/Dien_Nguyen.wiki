@@ -1,0 +1,22 @@
+'''emphasize''' this text
+A single newline has no effect.
+Like this
+
+An empty line starts a new paragraph. <br> Br tag also works
+*bullet 1
+*bullet 2
+#number 1
+#number 2
+;term
+:definition
+
+<tt>typewriter font</tt>
+<code>computer code font</code>
+
+<s>Strike out</s>
+
+<u>Underline</u>
+
+Super script: x<sup>2</sup>
+Subscript: x<sub>2</sub>
+
