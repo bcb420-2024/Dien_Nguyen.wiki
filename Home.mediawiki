@@ -1,6 +1,13 @@
-'''About me'''
+<h2>About me</h2>
 
-My name is Dien Nguyen and I'm a 4th-year undergraduate student at UofT. I am doing a specialist in Bioinformatics and Computational Biology, and a major in Computer Science. Right now, I'm working on data visualizations in the ePlant browser for the [[Provart Lab|https://provart.csb.utoronto.ca/]]. My email address is: dien.nguyen@mail.utoronto.ca
+My name is Dien Nguyen and I'm a 4th-year undergraduate student at UofT. I am doing a specialist in Bioinformatics and Computational Biology, and a major in Computer Science. Right now, I'm working on data visualizations in the ePlant browser for the [[Provart Lab|https://provart.csb.utoronto.ca/]]. 
 
-Links to each of my journal entries:
+<h2>Contact</h2>
+My email address is: dien.nguyen@mail.utoronto.ca
+
+
+<h2>Journal</h2>
+Links to my journal entries:
 * [[Docker set up]]
+
+
