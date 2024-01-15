@@ -9,5 +9,6 @@ My email address is: dien.nguyen@mail.utoronto.ca
 <h2>Journal</h2>
 Links to my journal entries:
 * [[Docker set up]]
+* [[Model references]]
 
 
