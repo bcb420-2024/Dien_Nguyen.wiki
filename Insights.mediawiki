@@ -1,0 +1,6 @@
+All of my insights will be stored here!
+
+;This is a sample insight
+:2024-01-15
+;This is another insight
+:2024-01-15
