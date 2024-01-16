@@ -1,0 +1,19 @@
+<h2>Chapter 2: Installing R and RStudio</h2>
+Estimated time: 30 minutes
+
+Actual time: 1 hr 5 min
+
+*It is recommended to use RStudio through docker, instead of the local Rstudio application
+*The docker image to where all submitted code needs to run is [[bcb420-base-image:winter2024|https://hub.docker.com/repository/docker/risserlin/bcb420-base-image]], so use it to do assignments to guarantee full compilation marks
+*To run docker from powershell, use this command: docker run -e PASSWORD=changeit -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
+
+Exercise 2.11.1
+
+<code>seqinr::words(3, c("A", "G", "C", "U"))</code> produces the following output:
+
+<code> [1] "AAA" "AAG" "AAC" "AAU" "AGA" "AGG" "AGC" "AGU" "ACA" "ACG" "ACC"
+[12] "ACU" "AUA" "AUG" "AUC" "AUU" "GAA" "GAG" "GAC" "GAU" "GGA" "GGG"
+[23] "GGC" "GGU" "GCA" "GCG" "GCC" "GCU" "GUA" "GUG" "GUC" "GUU" "CAA"
+[34] "CAG" "CAC" "CAU" "CGA" "CGG" "CGC" "CGU" "CCA" "CCG" "CCC" "CCU"
+[45] "CUA" "CUG" "CUC" "CUU" "UAA" "UAG" "UAC" "UAU" "UGA" "UGG" "UGC"
+[56] "UGU" "UCA" "UCG" "UCC" "UCU" "UUA" "UUG" "UUC" "UUU"</code>
