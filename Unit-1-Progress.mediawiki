@@ -1,0 +1,43 @@
+<h2>Chapter 5</h2>
+Estimated time: 20 minutes
+
+Actual time: 20 minutes
+
+Model references:
+
+;a procedure in the methods section of a journal article, as I would cite it in a technical report
+:Following Seurat's procedure for removing unstable cells from the dataset, the results are as follows: ...
+
+;a piece of code found on Stack Overflow, in a comment
+: # source code found [[here|https://stackoverflow.com/questions/1296646/sort-order-data-frame-rows-by-multiple-columns?rq=2]], by Dirk Eddelbuettel
+
+;contents from classmate's journal that you incorporate into your own journal
+:Based on xyz's journal (insert link), ...
+
+<h2>Chapter 6</h2>
+Estimated time: 2 hours
+
+Actual time: 1 day
+
+It took a while to backup because I had to take my laptop everywhere and uploading it to the could stops when I close it.
+<h2>Chapter 7</h2>
+Estimated time: 30 minutes
+
+Actual time: 20 minutes
+
+Things to keep in mind:
+*Don't hijack threads. Start a new thread if you have something new to discuss
+*Instead of uploading screenshots, copy/paste code or error messages so that others can easily recreate the problem or Google solutions
+*Before posting, read all previous discussions to see if something similar has been discussed
+*Resolve thread when done - share what worked/what didn't, don't just leave. This is to help you and others know what has been done, or how something can be improved.
+
+Self evaluation:
+#'''Bad'''. Zachery should have described the problem and copy/paste the error message that he got. He should also include what he has done to try to fix it and the outcomes of that.
+#'''Bad'''. He should start a new thread with a descriptive subject line instead of hijacking Zach's thread.
+#'''Good'''. We don't have to directly address anyone when posting.
+
+<h2>Chapter 8</h2>
+Estimated time: 20 minutes
+
+Actual time: 30 minutes
+
