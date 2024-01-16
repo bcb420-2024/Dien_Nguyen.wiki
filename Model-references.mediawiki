@@ -1,8 +1,0 @@
-;a procedure in the methods section of a journal article, as I would cite it in a technical report
-:Following Seurat's procedure for removing unstable cells from the dataset, the results are as follows: ...
-
-;a piece of code found on Stack Overflow, in a comment
-: # source code found [[here|https://stackoverflow.com/questions/1296646/sort-order-data-frame-rows-by-multiple-columns?rq=2]], by Dirk Eddelbuettel
-
-;contents from classmate's journal that you incorporate into your own journal
-:Based on xyz's journal (insert link), ...
