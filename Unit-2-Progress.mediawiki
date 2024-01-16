@@ -17,3 +17,5 @@ Exercise 2.11.1
 [34] "CAG" "CAC" "CAU" "CGA" "CGG" "CGC" "CGU" "CCA" "CCG" "CCC" "CCU"
 [45] "CUA" "CUG" "CUC" "CUU" "UAA" "UAG" "UAC" "UAU" "UGA" "UGG" "UGC"
 [56] "UGU" "UCA" "UCG" "UCC" "UCU" "UUA" "UUG" "UUC" "UUU"</code>
+
+Link to notebook: [https://github.com/bcb420-2024/Dien_Nguyen/blob/main/Exercise_2.11.1.Rmd]
