@@ -1,0 +1,14 @@
+Estimated time: 1 hour
+
+Actual time: 45 min
+
+<h3>Creating the docker image</h3>
+*To create docker file, on VSCode, create a new file called Dockerfile
+*To include the base image, place <code>FROM risserlin/bcb420-base-image:winter2024</code> on the first line
+*To build the docker image from the docker file, run <code>docker build -t dien-image .</code> in the same directory. Here, <code>dien-image</code> is the name of the docker image.
+*Run <code>docker images</code> to check that it has built successfully.
+*To create the container, run <code>docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 dien-image</code> on Powershell
+
+<h3>Calculate log fold change in RStudio</h3>
+*<code>apply</code> function can be used to apply a function to each row of a matrix or dataframe
+*Get log fold change by <code>log2(mean(cond) / mean(ctrl))</code>
