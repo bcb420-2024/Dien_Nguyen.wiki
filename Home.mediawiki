@@ -10,5 +10,6 @@ My email address is: dien.nguyen@mail.utoronto.ca
 Links to my journal entries:
 * [[Docker set up]]
 * [[Unit 1 Progress]]
+* [[Homework: create new docker image and R exercise]]
 
 
