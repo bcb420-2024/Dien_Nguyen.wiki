@@ -1,0 +1,26 @@
+<h3>Title of data set</h3>
+Contribution of brain pericytes in blood-brain barrier formation and maintenance: A transcriptomic study of cocultured human endothelial cells derived from hematopoietic stem cells, link: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144474 GSE144474]
+
+It is taken from GEO (Gene Expression Omnibus).
+
+<h3>Overview of dataset</h3>
+*3 conditions: solocultured ECs, ECs cocultured with bovine pericytes, ECs cocultured with human pericytes
+*Analyzed at 3 timepoints: (0 or 24), 48, 96 hours after culturing
+*3 replicates per condition per timepoint 
+*Sequenced using Illumina NextSeq 500
+
+<h3>Notes from paper</h3>
+*Interaction of endothelial cells and brain pericytes induces brain-blood barrier (BBB) characteristics in brain ECs during embryogenesis
+*Pericytes are a type of vascular cells embedded in basement membrane, important for BBB functioning
+*Can be used to differentiate stem cells into ECs and then BBB in vitro
+*'''Molecular events in BBB maturation are not fully understood'''
+Analyzed using MACE (Massive Analysis of cDNA Ends)
+*'''Unknown how communication between pericytes and brain ECs regulates BBB'''
+<h4>Results and discussion</h4>
+*Reduction of endothelial permeability over time for ECs cocultured with brain pericytes --> brain pericytes are involved in regulating/inducing BBB features
+*Only few genes are differentially expressed when comparing solocultured or cocultured ECs, so only small % of genes responsible for barrier tightening
+*Genes to study further:
+**ACKR1 - related to secretion of CXCL1 by pericytes
+**BMPER
+*Pathways of interest:
+**Wnt pathway and how it fits into this differentiation timeline
