@@ -12,5 +12,6 @@ Links to my journal entries:
 * [[Unit 1 Progress]]
 * [[Homework: create new docker image and R exercise]]
 * [[Homework: find data set and take notes]]
+* [[Notes on normalization methods paper]]
 
 
