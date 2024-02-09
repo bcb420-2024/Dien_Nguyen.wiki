@@ -8,6 +8,12 @@
 **Genes per sample (mean and standard deviation)
 *Plotted using ggplot2
 *The samples are coded, so I had to manually create a vector with informative sample names for easier interpretation
+
+<h3>Insights</h3>
 *The sequencing depth seems consistent, not too much deviation between each sample. 
 *The number of genes are also similar across the different samples.
+*There are three conditions, the control is the solo cultured endothelial cells (ECs). The test conditions are ECs cocultured with human pericytes, and ECs cocultured with bovine pericytes. For each condition, there are 3 samples, which are sampled at different timepoints, and for each timepoint there are three replicated. In total, there are 27 samples.
+*There were no genes that were duplicated, or had their expression measured twice in one sample.
+
+
 
