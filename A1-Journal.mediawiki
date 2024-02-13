@@ -29,3 +29,10 @@ Execution halted </code>
 *The data set from the <code>hgnc</code> package also doesn't contain mappings of gene symbols that start with LOC, which are likely pseudogenes, or genes that have not been extensively studied. Around 30% of the genes were unmapped, but when searched online, the LOC + entrez ID gene name came up. 
 *Switched to using <code>org.Hs.eg.db</code> package instead. I was able to map more than 99% of the entrez IDs using this package, since the LOC genes were mapped.
 *Knitting also ran without error.
+
+<h3>Normalization</h3>
+* Possible options: TMM using edgeR or RLE using DESeq
+* Both methods are quite similar and results should not differ much, both assume that most of the genes are non-DE genes
+* Method chosen: TMM using edgeR
+* Have to specify groups (group replicates together)
+* Before and after plots using ggplot2 to plot distribution.
