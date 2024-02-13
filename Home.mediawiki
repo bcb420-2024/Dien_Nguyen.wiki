@@ -13,5 +13,6 @@ Links to my journal entries:
 * [[Homework: create new docker image and R exercise]]
 * [[Homework: find data set for A1 and take notes]]
 * [[Notes on normalization methods paper]]
+* [[A1 Journal]]
 
 
