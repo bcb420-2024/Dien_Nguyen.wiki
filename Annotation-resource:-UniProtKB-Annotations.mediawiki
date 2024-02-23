@@ -9,6 +9,6 @@
 #'''Where can I find this data? (link to the download web address or ftp site or publication where it can be found)'''
 #:*The download site for UniProtKB can be accessed [https://www.uniprot.org/uniprotkb here].
 #'''How is the data formatted and released? Does it exist in some sort of standard file format?'''
-#:*The data is formatted in fasta, text and xml formats.
+#:*The data is formatted in fasta, text and xml formats. All of these files are available to download on their website.
 #'''What identifiers are associated with these annotations?'''
 #:*Each entry in the UniProtKB database has its own UniProt identifier. There is a ID mapping tool that can map UniProtKB identifiers to other commonly used identifiers. 
