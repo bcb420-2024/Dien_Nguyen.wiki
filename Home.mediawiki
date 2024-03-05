@@ -14,6 +14,7 @@ Links to my journal entries:
 * [[Homework: find data set for A1 and take notes]]
 * [[Notes on normalization methods paper]]
 * [[A1 Journal]]
+* [[Annotation resource: UniProtKB Annotations]]
 * [[Notes on outdated gene annotations paper]]
 
 
