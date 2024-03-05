@@ -16,5 +16,6 @@ Links to my journal entries:
 * [[A1 Journal]]
 * [[Annotation resource: UniProtKB Annotations]]
 * [[Notes on outdated gene annotations paper]]
+* [[Notes on ORA gold standards paper]]
 
 
