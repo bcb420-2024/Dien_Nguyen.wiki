@@ -1,0 +1,12 @@
+#'''What is the top term returned in each data source?'''
+#*In GO:BP, the top term is immune system process, in Reactome, the top term is Immune System and in Wiki Pathways, the top term is Allograft rejection.
+#'''How many genes are in each of the above gene sets returned?''' 
+#*There are 2103, 2052, 88 genes in each of the gene sets listed above, respectively.
+#'''How many genes from our query are found in the above gene sets?'''
+#*There are 359, 337, 32 genes in our query that are found in the above gene sets, respectively.
+#'''Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?'''
+#*Yes, the results changed. The top term in GO:BP is antigen processing and presentation and in Reactome is Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell. The top term in Wiki Pathways remain the same.
+#'''Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
+#*I think this list represents the immunoreactive subtype.
+#'''Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?'''
+#*Yes, it is annotated in GO:BP. It is associated with the term positive regulation of biological process.
