@@ -1,3 +1,4 @@
+<h3>Answer questions</h3>
 #'''What is the top term returned in each data source?'''
 #*In GO:BP, the top term is immune system process, in Reactome, the top term is Immune System and in Wiki Pathways, the top term is Allograft rejection.
 #'''How many genes are in each of the above gene sets returned?''' 
@@ -10,3 +11,10 @@
 #*I think this list represents the immunoreactive subtype.
 #'''Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?'''
 #*Yes, it is annotated in GO:BP. It is associated with the term positive regulation of biological process.
+
+<h3>Results</h3>
+Default term size:
+[https://github.com/bcb420-2024/Dien_Nguyen/files/14528078/gProfiler_hsapiens_3-7-2024_12-45-36.PM.gem.txt gProfiler_hsapiens_3-7-2024_12-45-36 PM.gem.txt]
+
+3-200 term size:
+[https://github.com/bcb420-2024/Dien_Nguyen/files/14528080/gProfiler_hsapiens_3-7-2024_12-45-05.PM.gem.txt gProfiler_hsapiens_3-7-2024_12-45-05 PM.gem.txt]
