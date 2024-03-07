@@ -17,6 +17,6 @@ Links to my journal entries:
 * [[Annotation resource: UniProtKB Annotations]]
 * [[Notes on outdated gene annotations paper]]
 * [[Notes on ORA gold standards paper]]
-* [[G:Profiler Homework]]
+* [[Homework: G:Profiler]]
 
 
