@@ -20,6 +20,7 @@
 **The p-values for the up-regulated pathways are quite low, and only 2 pass the threshold. So, for interpretations, I will go ahead and consider terms with higher p-values as well.
 **The terms for the combined query is very general, does not provide much information about the up or down-regulated pathways.
 *Use bar graph to visualize top 10 significant pathways. Color scale to describe the number of intersecting genes for each term.
+*Tried to use <code>gridExtra::grid.arrange()</code> function to stack the two barplots side by side, but there is not enough space.
 
 <h3>Interpret results</h3>
 *Upregulated processes to note:
