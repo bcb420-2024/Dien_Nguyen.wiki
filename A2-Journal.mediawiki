@@ -1,3 +1,8 @@
+<h3>Things to remember from A1</h3>
+*Include A1 analysis in report, assume reader has not read A1.
+*Every figure needs a figure caption
+*Answer all questions in one area, can link to figures/analysis in the markdown.
+
 <h3>Plot MDS</h3>
 *To select the factors for DEG analysis, I look at the MDS plots. I plotted two plots: one where the data are grouped by timepoints, and one where the data are grouped by treatment. In the first one, the dots from the same group look very separated and far from each other, whereas in the second MDS, the dots from the same treatment look closer together and I can draw lines to separate them.
 *So, I decided to go with grouping by treatment. The three treatments are: Solo-cultured, co-cultured with bovine epithelial cells, and co-cultured with human epithelial cells.
@@ -5,4 +10,31 @@
 <h3>DEG</h3>
 *I used edgeR for differential expression analysis because I'm more familiar with it. DESeq and edgeR are the two most popular packages for DEG for bulk RNA sequencing, and they are quite similar, so I just picked the one that is easier for me to do. 
 *When plotting the volcano plot, I wanted to label the genes that are most differentially expressed. I set the logFC (log fold change) to be 0.6, and only took the ones with logFC > 0.6 and P-value < 0.05. [https://biocorecrg.github.io/CRG_RIntroduction/volcano-plots.html Link] to where I got some of the code for the volcano plot from. I added some extra code to position the text and legend.
+*Since there are 3 groups, I had to add contrast using the <code>makeContrasts</code> function in edgeR, to compare the solo-cultured ECs against the other two treated samples. 
+
+<h3>Over-representation analysis</h3>
+*Use G:profiler because it is very well-documented and frequently updated. It is using the latest version of GO annotations too. 
+*G:profiler also has an R package and the results are easy to access and interpret.
+*In order to see the genes that intersect between the query and the gene set, must set <code>evcodes=TRUE</code> when running <code>gost</code> function.
+*Observations: 
+**The p-values for the up-regulated pathways are quite low, and only 2 pass the threshold. So, for interpretations, I will go ahead and consider terms with higher p-values as well.
+**The terms for the combined query is very general, does not provide much information about the up or down-regulated pathways.
+*Use bar graph to visualize top 10 significant pathways. Color scale to describe the number of intersecting genes for each term.
+
+<h3>Interpret results</h3>
+*Upregulated processes to note:
+**Sodium-independent organic anion transport
+**Signaling
+**Response to stimulus
+**Cell-matrix adhesion
+**Cell adhesion
+
+*Highly expressed genes:
+**SL0C1C1, SLC02A1, SLC05A1
+**ACKR1
+**NOTCH3
+**LYVE1
+**ABCA1
+**CDH15
+**BMPER
 
