@@ -1,0 +1,19 @@
+<h3>Overview</h3>
+*GSEA considers experiments with genome-wide expression profiles from samples belonging to 2 classes, labeled 1 or 2. Genes are ranked based on correlation between expression and class distinction, which results in ranked list L
+*'''Goal of GSEA:''' For each gene set S, determine whether members of S are randomly distributed throughout L or primarily found at the top or bottom
+
+<h3>How it works</h3>
+#'''Calculation of enrichment score (ES)'''
+#*ES indicates the degree to which set S is overrepresented in list L
+#*Use a running sum statistic: add when gene in L is in set S, subtract when gene in L not in set S
+#*ES corresponds to KS-like statistic
+#'''Estimate significance level of ES'''
+#*This is known as the nominal P value.
+#'''Adjustment for multiple hypothesis testing'''
+#*Normalize ES for each gene set, resulting in normalized enrichment score (NES)
+#*Calculate FDR for each NES to get the false positive probability
+
+<h3>Leading edge set</h3>
+*Not all genes of a gene set will usually participate in a biological process
+*Leading gene set contains genes in gene set S that appear in list L, before or at the point where running sum reaches max deviation from O --> enrichment signal
+*Examination of leading edge subset can reveal a biologically important subset within a gene set
