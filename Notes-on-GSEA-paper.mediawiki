@@ -1,3 +1,6 @@
+<h3>Source</h3>
+Subramanian A, Tamayo P, Mootha VK, Mukherjee S, Ebert BL, Gillette MA, Paulovich A, Pomeroy SL, Golub TR, Lander ES, Mesirov JP. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A. 2005 Oct 25;102(43):15545-50. doi: 10.1073/pnas.0506580102. Epub 2005 Sep 30. PMID: 16199517; PMCID: PMC1239896.
+
 <h3>Overview</h3>
 *GSEA considers experiments with genome-wide expression profiles from samples belonging to 2 classes, labeled 1 or 2. Genes are ranked based on correlation between expression and class distinction, which results in ranked list L
 *'''Goal of GSEA:''' For each gene set S, determine whether members of S are randomly distributed throughout L or primarily found at the top or bottom
@@ -12,6 +15,7 @@
 #'''Adjustment for multiple hypothesis testing'''
 #*Normalize ES for each gene set, resulting in normalized enrichment score (NES)
 #*Calculate FDR for each NES to get the false positive probability
+[https://github.com/bcb420-2024/Dien_Nguyen/assets/79030483/da6883d4-6bc3-4b4d-b980-5d23163a5fc5 View process]
 
 <h3>Leading edge set</h3>
 *Not all genes of a gene set will usually participate in a biological process
