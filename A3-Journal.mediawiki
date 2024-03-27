@@ -1,0 +1,10 @@
+<h3>Thresholded overrepresentation analysis</h3>
+*I decided to use GSEA because it's one of the best tools and easy to use. There's also a lot of documentation on GSEA.
+*Since there was no GSEA for R, I first opted for an R package called [https://github.com/GSEA-MSigDB/GSEA_R GSEA_R]. However, the Rstudio server crashes every time I run the gsea function.
+*[https://github.com/ctlab/fgsea fgsea] is another option I tried. However, the results are not formatted to work with Cytoscape, so it produced an error. Some extra columns have to be added in order for Cytoscape to properly parse it.
+*Finally decided to use the desktop GSEA tool in the end since it's straight-forward, and there's less space for error.
+*Used [https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt this geneset]
+*Results:
+**
+
+
