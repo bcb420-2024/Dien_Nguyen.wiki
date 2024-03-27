@@ -18,6 +18,8 @@ Links to my journal entries:
 * [[Notes on outdated gene annotations paper]]
 * [[Notes on ORA gold standards paper]]
 * [[Homework: G:Profiler]]
+* [[A2 Journal]]
 * [[Notes on GSEA paper]]
 * [[Homework: GSEA]]
+* [[A3 Journal]]
 
